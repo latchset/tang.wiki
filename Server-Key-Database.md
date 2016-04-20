@@ -34,4 +34,4 @@ You may freely move keys between an advertised and unadvertised state as your po
 
 The Tang protocol uses two different kinds of keys: signing and recovery. This usage is determined by the file's extension. Signing keys have names that end in '.sig'. Recovery keys have names that end in '.rec'. Keys without either suffix will be ignored by the server.
 
-NOTE WELL: You MUST NOT change a key's usage. Attempting to do so will compromise the security of the system.
+**NOTE WELL**: You MUST NOT change a key's usage. Attempting to do so will compromise the security of the system.
